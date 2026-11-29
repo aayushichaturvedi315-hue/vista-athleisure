@@ -10,7 +10,7 @@ h2{font-size:1.9rem;margin:3rem 0 1.2rem}
 .btn-ghost{background:none;color:var(--gold);font-weight:700;border:2px solid var(--gold);border-radius:8px}
 .btn-ghost:hover{background:var(--gold);color:#2b2112}
 .btn-cream{background:#fbf7ee;color:var(--rust);font-weight:700;border:1px solid #cfc6b0;border-radius:6px}
-.hero-banner{height:280px;background:var(--dark) url(logo.png) center/auto 90% no-repeat}
+.hero-banner{aspect-ratio:4/1;height:auto;background:var(--dark) url(logo.png) center/contain no-repeat}
 .hero-text{background:var(--dark);padding:2.2rem 1rem 1.5rem;text-align:center}
 .hero-text h1{color:#fff;font-family:system-ui,Arial,sans-serif;font-weight:800;font-size:2rem}
 .hero-text p{color:#d9d2c3;max-width:520px;margin:.5rem auto 0}
