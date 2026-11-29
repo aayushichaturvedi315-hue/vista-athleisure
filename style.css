@@ -41,3 +41,48 @@ footer a{text-decoration:none;color:inherit}footer span{margin:0 .6rem}
 @media(max-width:767px){.hero-banner{height:200px}.hero-text h1{font-size:1.6rem}}
 html{scroll-behavior:smooth}
 section[id]{scroll-margin-top:70px}
+/* ===== ADDITIONS: timeline, FAQ, hover effects, logo-style design ===== */
+/* Fix: card labels were too pale to read */
+.tile strong{color:#2f3a2c}
+/* How It Works timeline */
+.timeline{position:relative;padding-left:64px}
+.timeline-line{position:absolute;left:22px;top:0;bottom:0;width:4px;background:rgba(237,180,75,.25);border-radius:4px}
+.timeline-fill{width:100%;height:0;background:var(--gold);border-radius:4px;transition:height .15s linear}
+.t-step{position:relative;margin-bottom:2rem}
+.t-dot{position:absolute;left:-64px;top:0;width:48px;height:48px;border-radius:50%;background:var(--brown);border:3px solid rgba(237,180,75,.4);color:#cfc4ae;display:flex;align-items:center;justify-content:center;font-weight:800;z-index:1;transition:all .3s}
+.t-step h3{color:#fff;font-style:italic;font-weight:800;font-size:1.3rem;margin:.55rem 0 .8rem}
+.t-body{opacity:.4;transition:opacity .4s}
+.t-step.active .t-body{opacity:1}
+.t-step.active .t-dot{background:var(--gold);border-color:var(--gold);color:#2b2112;transform:scale(1.12);box-shadow:0 0 0 6px rgba(237,180,75,.22)}
+/* FAQ accordion */
+.accordion-item{background:var(--cream);border:0;border-radius:8px!important;margin-bottom:10px;overflow:hidden}
+.accordion-button{background:var(--cream);color:var(--ink);font-weight:700}
+.accordion-button:not(.collapsed){background:var(--gold);color:#2b2112;box-shadow:none}
+.accordion-button:focus{box-shadow:0 0 0 .2rem rgba(237,180,75,.4)}
+.accordion-body{color:#2f3a2c}
+/* Hover effects */
+.tile,.box,.contact-card{transition:transform .25s,box-shadow .25s,border-color .25s}
+.tile:hover,.contact-card:hover{transform:translateY(-6px);box-shadow:0 12px 24px rgba(0,0,0,.35);border-color:var(--gold)}
+.box:hover{transform:translateY(-4px);box-shadow:inset 5px 0 0 var(--gold),0 10px 20px rgba(0,0,0,.3)}
+.ph img,.mock img{transition:transform .4s}
+.tile:hover .ph img,.mock:hover img{transform:scale(1.07)}
+.mock{outline:3px solid transparent;transition:transform .25s,box-shadow .25s,outline-color .25s}
+.mock:hover{transform:translateY(-4px);box-shadow:0 10px 22px rgba(0,0,0,.4);outline-color:var(--gold)}
+.btn-vista,.btn-ghost,.btn-cream{transition:transform .2s,box-shadow .2s,background .2s,color .2s}
+.btn-vista:hover,.btn-ghost:hover,.btn-cream:hover{transform:translateY(-2px);box-shadow:0 6px 14px rgba(237,180,75,.35)}
+.nav-link{position:relative}
+.nav-link::after{content:"";position:absolute;left:8px;right:8px;bottom:2px;height:2px;background:var(--gold);transform:scaleX(0);transition:transform .25s}
+.nav-link:hover::after{transform:scaleX(1)}
+.wa-float{animation:pulse 2.4s infinite}
+.wa-float:hover{animation:none;transform:scale(1.06)}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(237,180,75,.6)}70%{box-shadow:0 0 0 16px rgba(237,180,75,0)}100%{box-shadow:0 0 0 0 rgba(237,180,75,0)}}
+/* Logo-inspired design: halftone dots, slanted bold type, sparkle star, outlined badge */
+.hero-text{background-image:linear-gradient(to bottom,rgba(28,24,20,0),var(--dark) 92%),radial-gradient(rgba(237,180,75,.26) 2px,transparent 2.6px);background-size:100% 100%,20px 20px}
+#how-it-works,#faq{background-image:linear-gradient(to bottom,var(--brown) 4%,rgba(61,49,40,0) 45%),radial-gradient(rgba(237,180,75,.12) 2px,transparent 2.6px);background-size:100% 100%,22px 22px}
+.cta{background:radial-gradient(rgba(43,33,18,.2) 2px,transparent 2.6px) 0 0/20px 20px,var(--gold)}
+h2{font-style:italic;text-transform:uppercase;letter-spacing:.03em}
+h2::before{content:"\2726";font-style:normal;font-size:.6em;margin-right:.6rem;vertical-align:middle}
+.btn-vista,.btn-ghost{text-transform:uppercase;font-style:italic;letter-spacing:.06em}
+.badge-logo{display:inline-block;border:3px solid var(--gold);border-radius:14px;padding:.15rem .9rem;margin-bottom:.9rem;font-weight:900;font-style:italic;letter-spacing:.08em;color:var(--gold);background:#14110e;transform:skew(-8deg)}
+/* Respect people who turn animations off on their device */
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
