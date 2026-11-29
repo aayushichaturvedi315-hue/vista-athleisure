@@ -11,9 +11,15 @@ function wireLinks(root = document) {
 }
 // Gallery list: put an image file name in img:"" (e.g. "jersey1.jpg") once the mock-ups are ready
 const designs = [
-  { t: "Football home kit", c: "jerseys", img: "" }, { t: "Football home kit", c: "jerseys", img: "" }, { t: "Football home kit", c: "jerseys", img: "" },
-  { t: "Football home kit", c: "hoodies", img: "" }, { t: "Football home kit", c: "sweatshirts", img: "" }, { t: "Football home kit", c: "jackets", img: "" },
-  { t: "Football home kit", c: "jerseys", img: "" }, { t: "Football home kit", c: "hoodies", img: "" }, { t: "Football home kit", c: "jackets", img: "" }
+  { t: "Football jersey · White", c: "jerseys", img: "img/jersey-white-front.jpg", back: "img/jersey-white-back.jpg" },
+  { t: "Football jersey · Navy", c: "jerseys", img: "img/jersey-navy-front.jpg", back: "img/jersey-navy-back.jpg" },
+  { t: "Football jersey · Sage green", c: "jerseys", img: "img/jersey-sage-front.jpg", back: "img/jersey-sage-back.jpg" },
+  { t: "Football jersey · Maroon", c: "jerseys", img: "img/jersey-maroon-front.jpg", back: "img/jersey-maroon-back.jpg" },
+  { t: "Football jersey · Light blue", c: "jerseys", img: "img/jersey-lightblue-front.jpg", back: "img/jersey-lightblue-back.jpg" },
+  { t: "Goalkeeper kit · Black and red web print", c: "jerseys", img: "img/keeper-web-front.jpg", back: "img/keeper-web-back.jpg" },
+  { t: "Goalkeeper kit · Black and red", c: "jerseys", img: "img/keeper-black-red-front.jpg", back: "img/keeper-black-red-back.jpg" },
+  { t: "Goalkeeper kit · Black and burgundy", c: "jerseys", img: "img/keeper-blank-front.jpg", back: "img/keeper-blank-back.jpg" },
+  { t: "Varsity jacket · Black and burgundy", c: "jackets", img: "img/jacket-varsity.jpg", back: "" }
 ];
 let shown = [], cur = 0;
 function renderGallery(filter = "all") {
@@ -21,10 +27,20 @@ function renderGallery(filter = "all") {
   document.getElementById("gallery-grid").innerHTML = shown.map((d, i) =>
     `<div class="col-6 col-md-4"><button class="mock ${i % 2 ? "alt" : ""}" data-i="${i}" aria-label="Open ${d.t}">${d.img ? `<img src="${d.img}" alt="${d.t}">` : "[Mock-up]"}</button><div class="cap">${d.t}</div></div>`).join("");
 }
+function viewHTML(d) {
+  if (!d.img) return `<div class="mock alt" style="cursor:default">[Mock-up]</div>`;
+  if (!d.back) return `<img src="${d.img}" class="d-block mx-auto img-fluid" alt="${d.t}">`;
+  const v = [["Front", d.img], ["Back", d.back]];
+  return `<div id="view" class="carousel slide" data-bs-interval="false">
+    <div class="carousel-inner">${v.map((x, i) => `<div class="carousel-item ${i ? "" : "active"}"><img src="${x[1]}" class="d-block mx-auto" alt="${d.t} ${x[0].toLowerCase()}"><div class="text-center fw-bold mt-2">${x[0]}</div></div>`).join("")}</div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#view" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span><span class="visually-hidden">Previous</span></button>
+    <button class="carousel-control-next" type="button" data-bs-target="#view" data-bs-slide="next"><span class="carousel-control-next-icon"></span><span class="visually-hidden">Next</span></button>
+  </div><p class="text-center small mt-2 mb-0">Swipe or use the arrows to see the back</p>`;
+}
 function openModal(i) {
   cur = (i + shown.length) % shown.length; const d = shown[cur];
   document.getElementById("modal-title").textContent = d.t;
-  document.getElementById("modal-img").innerHTML = d.img ? `<img src="${d.img}" class="img-fluid" alt="${d.t}">` : `<div class="mock alt" style="cursor:default">[Mock-up]</div>`;
+   document.getElementById("modal-img").innerHTML = viewHTML(d);
   const a = document.getElementById("modal-wa"); a.dataset.wa = "Hi Vista, I'm interested in this design: " + d.t; wireLinks(a.parentElement);
   bootstrap.Modal.getOrCreateInstance(document.getElementById("designModal")).show();
 }
