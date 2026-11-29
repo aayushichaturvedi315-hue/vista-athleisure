@@ -69,14 +69,3 @@ document.addEventListener("DOMContentLoaded", () => {
   window.addEventListener("resize", update);
   update();
 });
-In index.html find the Contact menu item:
-  <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-and paste this line just ABOVE it:
-  <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
- 
-OPTIONAL 2 - add a logo-style badge above the main headline
-In index.html find:
-  <div class="hero-text"><h1>
-and change it to:
-  <div class="hero-text"><span class="badge-logo">ORDERS FROM 10 PIECES</span><h1>
- 
