@@ -123,3 +123,21 @@ h2::before{content:"";display:inline-block;width:.35em;height:.9em;background:va
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 /* Make the background VISTA text more visible */
 .wm{color:rgba(237,180,75,.14)!important}
+/* Hero: text left, halftone circle with VISTA badge right */
+.hero{padding-top:2.5rem}
+.hero-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:1.5rem;align-items:center}
+.hero-copy h1{color:#fff;font-size:clamp(2rem,5vw,3.4rem);line-height:1.02;text-transform:uppercase;font-style:italic;font-weight:900;margin:.9rem 0 .8rem}
+.hero-copy p{color:#f6c668;max-width:460px;margin:0 0 1.3rem}
+.hero-copy .hero-btns{padding:0;justify-content:flex-start}
+.hero-art{position:relative;isolation:isolate;width:100%;max-width:460px;aspect-ratio:1;margin:0 auto;background:none}
+.hero-disc{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,rgba(237,180,75,.9) 3px,transparent 3.8px) 0 0/18px 18px;-webkit-mask-image:radial-gradient(circle,#000 58%,transparent 72%);mask-image:radial-gradient(circle,#000 58%,transparent 72%)}
+.hero-logo{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) skew(-8deg);font-family:"Arial Black",Impact,sans-serif;font-style:italic;font-weight:900;color:var(--gold-2);background:#0c0c0c;border:8px solid var(--gold);border-radius:16px;padding:.35rem 1.4rem;font-size:clamp(2.4rem,7vw,4.2rem);letter-spacing:.04em;box-shadow:0 0 40px rgba(0,0,0,.6);white-space:nowrap}
+.hero-dots{height:80px;margin-top:2.5rem;background:radial-gradient(circle,rgba(237,180,75,.8) 2px,transparent 2.6px) 0 0/16px 16px;-webkit-mask-image:linear-gradient(transparent,#000 60%);mask-image:linear-gradient(transparent,#000 60%)}
+@media(max-width:767px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-copy{text-align:center}
+  .hero-copy p{margin-left:auto;margin-right:auto}
+  .hero-copy .hero-btns{justify-content:center}
+  .hero-art{max-width:300px}
+  .hero-logo{border-width:5px;font-size:2.2rem}
+}
