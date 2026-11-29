@@ -69,9 +69,6 @@ document.addEventListener("DOMContentLoaded", () => {
   window.addEventListener("resize", update);
   update();
 });
- 
-=====================================================================
-OPTIONAL 1 - add a FAQ link to the menu
 In index.html find the Contact menu item:
   <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
 and paste this line just ABOVE it:
