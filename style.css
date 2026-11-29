@@ -141,3 +141,4 @@ h2::before{content:"";display:inline-block;width:.35em;height:.9em;background:va
   .hero-art{max-width:300px}
   .hero-logo{border-width:5px;font-size:2.2rem}
 }
+.wm{font-size:clamp(2rem,8vw,5.5rem)}
