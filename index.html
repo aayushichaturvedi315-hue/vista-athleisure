@@ -8,26 +8,28 @@
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <link href="style.css" rel="stylesheet">
 </head>
-<body>
+<body data-bs-spy="scroll" data-bs-target="#nav" data-bs-root-margin="-30% 0px -60% 0px">
 <div class="wm" aria-hidden="true">VISTA</div>
 
 <nav class="navbar navbar-expand-lg site-nav"><div class="container">
-  <a class="navbar-brand" href="index.html">VISTA</a>
+  <a class="navbar-brand" href="#home">VISTA</a>
   <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
   <div class="collapse navbar-collapse" id="nav"><ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
-    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-    <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
-    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
-    <li class="nav-item"><a class="nav-link" href="how-it-works.html">How It Works</a></li>
-    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-    <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
-    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+    <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+    <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+    <li class="nav-item"><a class="nav-link" href="#how-it-works">How It Works</a></li>
+    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+    <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
     <li class="nav-item ms-lg-3"><a class="btn btn-vista btn-sm px-3" data-wa href="#">Talk to us</a></li>
   </ul></div>
 </div></nav>
 
 <main class="page">
-  <section class="block">
+
+  <!-- HOME -->
+  <section class="block" id="home">
     <div class="hero-banner" role="img" aria-label="Vista logo"></div>
     <div class="hero-text">
       <span class="badge-logo">ORDERS FROM 10 PIECES</span>
@@ -36,76 +38,20 @@
     </div>
     <div class="hero-btns">
       <a class="btn btn-vista px-4" data-wa href="#">Talk to us on WhatsApp</a>
-      <a class="btn btn-ghost px-4" href="gallery.html">See our work</a>
+      <a class="btn btn-ghost px-4" href="#gallery">See our work</a>
+    </div>
+    <div class="container mt-5">
+      <h2>Why Vista</h2>
+      <div class="row g-3">
+        <div class="col-md-4"><div class="box">Fully customisable, down to the fabric</div></div>
+        <div class="col-md-4"><div class="box">Digital mock-ups and a physical sample</div></div>
+        <div class="col-md-4"><div class="box">Orders from just 10 pieces</div></div>
+      </div>
     </div>
   </section>
 
-  <section class="block"><div class="container">
-    <h2>Why Vista</h2>
-    <div class="row g-3">
-      <div class="col-md-4"><div class="box">Fully customisable, down to the fabric</div></div>
-      <div class="col-md-4"><div class="box">Digital mock-ups and a physical sample</div></div>
-      <div class="col-md-4"><div class="box">Orders from just 10 pieces</div></div>
-    </div>
-  </div></section>
-
-  <section class="block"><div class="container">
-    <h2>What we make</h2>
-    <p class="sub">Everything is customisable, including fabric. Orders from 10 pieces.</p>
-    <div class="row g-3 scroll-row">
-      <div class="col-6 col-lg-4 reveal"><div class="tile"><div class="ph"><img src="img/card-jersey.jpg" alt="Jerseys"></div><h3>Jerseys</h3><p>Customise: fabric, colours, names and numbers, logos, sizes.</p><a class="talk" data-wa="Hi Vista, I want to order jerseys." href="#">Talk to us</a></div></div>
-      <div class="col-6 col-lg-4 reveal"><div class="tile"><div class="ph"><img src="img/card-hoodie.jpg" alt="Hoodies"></div><h3>Hoodies</h3><p>Customise: fabric, colours, names and numbers, logos, sizes.</p><a class="talk" data-wa="Hi Vista, I want to order hoodies." href="#">Talk to us</a></div></div>
-      <div class="col-6 col-lg-4 reveal"><div class="tile"><div class="ph"><img src="img/card-jacket.jpg" alt="Jackets"></div><h3>Jackets</h3><p>Customise: fabric, colours, names and numbers, logos, sizes.</p><a class="talk" data-wa="Hi Vista, I want to order jackets." href="#">Talk to us</a></div></div>
-    </div>
-    <p class="mt-4"><a class="btn btn-ghost" href="products.html">See all products</a></p>
-  </div></section>
-</main>
-
-<section class="cta"><div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
-  <h3>Ready to kit out your team?</h3>
-  <a class="btn btn-black px-4" data-wa href="#">WhatsApp us</a>
-</div></section>
-
-<footer class="site-footer"><div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
-  <span class="brand">VISTA</span>
-  <div class="d-flex flex-wrap gap-3"><a data-ig href="#">Instagram</a><a data-tel href="#">Call</a><a data-wa href="#">WhatsApp</a></div>
-</div></footer>
-
-<a class="wa-float" data-wa href="#">WhatsApp</a>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script src="main.js"></script>
-</body>
-</html>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Products | Vista Athleisure</title>
-<meta name="description" content="Custom jerseys, hoodies and jackets from Vista Athleisure. Orders from 10 pieces.">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-<link href="style.css" rel="stylesheet">
-</head>
-<body>
-<div class="wm" aria-hidden="true">VISTA</div>
-
-<nav class="navbar navbar-expand-lg site-nav"><div class="container">
-  <a class="navbar-brand" href="index.html">VISTA</a>
-  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
-  <div class="collapse navbar-collapse" id="nav"><ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
-    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-    <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
-    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
-    <li class="nav-item"><a class="nav-link" href="how-it-works.html">How It Works</a></li>
-    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-    <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
-    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-    <li class="nav-item ms-lg-3"><a class="btn btn-vista btn-sm px-3" data-wa href="#">Talk to us</a></li>
-  </ul></div>
-</div></nav>
-
-<main class="page">
-  <section class="block"><div class="container">
+  <!-- PRODUCTS -->
+  <section class="block" id="products"><div class="container">
     <h2>What we make</h2>
     <p class="sub">Everything is customisable, including fabric. Orders from 10 pieces.</p>
     <div class="row g-3 scroll-row">
@@ -115,59 +61,9 @@
     </div>
     <p class="mt-4 sub">Ordering for yourself? Message us and we'll sort it out.</p>
   </div></section>
-</main>
 
-<section class="cta"><div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
-  <h3>Want to see designs first?</h3>
-  <a class="btn btn-black px-4" href="gallery.html">View the gallery</a>
-</div></section>
-
-<footer class="site-footer"><div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
-  <span class="brand">VISTA</span>
-  <div class="d-flex flex-wrap gap-3"><a data-ig href="#">Instagram</a><a data-tel href="#">Call</a><a data-wa href="#">WhatsApp</a></div>
-</div></footer>
-
-<a class="wa-float" data-wa href="#">WhatsApp</a>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script src="main.js"></script>
-</body>
-</html>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script src="main.js"></script>
-</body>
-</html>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gallery | Vista Athleisure</title>
-<meta name="description" content="Mock-ups of custom jerseys and jackets designed by Vista Athleisure.">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-<link href="style.css" rel="stylesheet">
-</head>
-<body>
-<div class="wm" aria-hidden="true">VISTA</div>
-
-<nav class="navbar navbar-expand-lg site-nav"><div class="container">
-  <a class="navbar-brand" href="index.html">VISTA</a>
-  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
-  <div class="collapse navbar-collapse" id="nav"><ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
-    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-    <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
-    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
-    <li class="nav-item"><a class="nav-link" href="how-it-works.html">How It Works</a></li>
-    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-    <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
-    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-    <li class="nav-item ms-lg-3"><a class="btn btn-vista btn-sm px-3" data-wa href="#">Talk to us</a></li>
-  </ul></div>
-</div></nav>
-
-<main class="page">
-  <section class="block"><div class="container">
+  <!-- GALLERY -->
+  <section class="block" id="gallery"><div class="container">
     <h2>Our designs</h2>
     <p class="sub">Mock-ups designed by Vista. Tap a design to see the front and back.</p>
     <div class="filters">
@@ -178,68 +74,9 @@
     <div class="row g-3" id="gallery-grid"></div>
     <p class="mt-4 sub">Like a design? <a class="text-warning" data-wa href="#">Talk to us on WhatsApp</a>.</p>
   </div></section>
-</main>
 
-<!-- Pop-up for a single design -->
-<div class="modal fade" id="designModal" tabindex="-1" aria-hidden="true">
-  <div class="modal-dialog modal-dialog-centered modal-lg"><div class="modal-content">
-    <div class="modal-header"><h5 class="modal-title" id="modal-title"></h5><button class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
-    <div class="modal-body">
-      <div id="modal-img"></div>
-      <div class="d-flex justify-content-between align-items-center mt-3 flex-wrap gap-2">
-        <div><button class="btn btn-ghost" id="prev" aria-label="Previous">&larr;</button> <button class="btn btn-ghost" id="next" aria-label="Next">&rarr;</button></div>
-        <a class="btn btn-vista" id="modal-wa" href="#">Message us about this design</a>
-      </div>
-    </div>
-  </div></div>
-</div>
-
-<section class="cta"><div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
-  <h3>Ready to kit out your team?</h3>
-  <a class="btn btn-black px-4" data-wa href="#">WhatsApp us</a>
-</div></section>
-
-<footer class="site-footer"><div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
-  <span class="brand">VISTA</span>
-  <div class="d-flex flex-wrap gap-3"><a data-ig href="#">Instagram</a><a data-tel href="#">Call</a><a data-wa href="#">WhatsApp</a></div>
-</div></footer>
-
-<a class="wa-float" data-wa href="#">WhatsApp</a>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script src="main.js"></script>
-</body>
-</html>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>How It Works | Vista Athleisure</title>
-<meta name="description" content="How a Vista custom order works: quote, mock-up, sample, production and delivery.">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-<link href="style.css" rel="stylesheet">
-</head>
-<body>
-<div class="wm" aria-hidden="true">VISTA</div>
-
-<nav class="navbar navbar-expand-lg site-nav"><div class="container">
-  <a class="navbar-brand" href="index.html">VISTA</a>
-  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
-  <div class="collapse navbar-collapse" id="nav"><ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
-    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-    <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
-    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
-    <li class="nav-item"><a class="nav-link" href="how-it-works.html">How It Works</a></li>
-    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-    <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
-    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-    <li class="nav-item ms-lg-3"><a class="btn btn-vista btn-sm px-3" data-wa href="#">Talk to us</a></li>
-  </ul></div>
-</div></nav>
-
-<main class="page">
-  <section class="block"><div class="container">
+  <!-- HOW IT WORKS -->
+  <section class="block" id="how-it-works"><div class="container">
     <h2>How It Works</h2>
     <p class="sub">Custom orders made simple. The standard timeline is about one month and depends on order size, factory schedules and how quickly designs and samples are approved.</p>
     <div class="timeline" id="timeline">
@@ -276,54 +113,9 @@
         </div></div></div>
     </div>
   </div></section>
-</main>
 
-<section class="cta"><div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
-  <h3>Ready to start your order?</h3>
-  <a class="btn btn-black px-4" data-wa href="#">WhatsApp us</a>
-</div></section>
-
-<footer class="site-footer"><div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
-  <span class="brand">VISTA</span>
-  <div class="d-flex flex-wrap gap-3"><a data-ig href="#">Instagram</a><a data-tel href="#">Call</a><a data-wa href="#">WhatsApp</a></div>
-</div></footer>
-
-<a class="wa-float" data-wa href="#">WhatsApp</a>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script src="main.js"></script>
-</body>
-</html>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>About | Vista Athleisure</title>
-<meta name="description" content="About Vista Athleisure, custom team wear for players, clubs and groups.">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-<link href="style.css" rel="stylesheet">
-</head>
-<body>
-<div class="wm" aria-hidden="true">VISTA</div>
-
-<nav class="navbar navbar-expand-lg site-nav"><div class="container">
-  <a class="navbar-brand" href="index.html">VISTA</a>
-  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
-  <div class="collapse navbar-collapse" id="nav"><ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
-    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-    <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
-    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
-    <li class="nav-item"><a class="nav-link" href="how-it-works.html">How It Works</a></li>
-    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-    <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
-    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-    <li class="nav-item ms-lg-3"><a class="btn btn-vista btn-sm px-3" data-wa href="#">Talk to us</a></li>
-  </ul></div>
-</div></nav>
-
-<main class="page">
-  <section class="block"><div class="container">
+  <!-- ABOUT -->
+  <section class="block" id="about"><div class="container">
     <h2>About Vista</h2>
     <p class="sub">Vista Athleisure makes custom team wear for players, clubs and groups who want something that looks like them. We make jerseys, hoodies and jackets, and every piece can be customised, from the fabric to the colours, names, numbers, logos and sizes. We work with small orders from just 10 pieces, and we check every design with a digital mock-up and a physical sample before anything goes into production. Our aim is simple: clothing that fits your team, looks good and holds up in use.</p>
     <div class="row g-3">
@@ -332,54 +124,9 @@
       <div class="col-md-4"><div class="box"><small>Checked first</small><p>A digital mock-up and a physical sample before production</p></div></div>
     </div>
   </div></section>
-</main>
 
-<section class="cta"><div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
-  <h3>Ready to kit out your team?</h3>
-  <a class="btn btn-black px-4" data-wa href="#">WhatsApp us</a>
-</div></section>
-
-<footer class="site-footer"><div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
-  <span class="brand">VISTA</span>
-  <div class="d-flex flex-wrap gap-3"><a data-ig href="#">Instagram</a><a data-tel href="#">Call</a><a data-wa href="#">WhatsApp</a></div>
-</div></footer>
-
-<a class="wa-float" data-wa href="#">WhatsApp</a>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script src="main.js"></script>
-</body>
-</html>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FAQ | Vista Athleisure</title>
-<meta name="description" content="Frequently asked questions about Vista Athleisure custom team wear.">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-<link href="style.css" rel="stylesheet">
-</head>
-<body>
-<div class="wm" aria-hidden="true">VISTA</div>
-
-<nav class="navbar navbar-expand-lg site-nav"><div class="container">
-  <a class="navbar-brand" href="index.html">VISTA</a>
-  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
-  <div class="collapse navbar-collapse" id="nav"><ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
-    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-    <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
-    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
-    <li class="nav-item"><a class="nav-link" href="how-it-works.html">How It Works</a></li>
-    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-    <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
-    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-    <li class="nav-item ms-lg-3"><a class="btn btn-vista btn-sm px-3" data-wa href="#">Talk to us</a></li>
-  </ul></div>
-</div></nav>
-
-<main class="page">
-  <section class="block"><div class="container">
+  <!-- FAQ -->
+  <section class="block" id="faq"><div class="container">
     <h2>FAQs</h2>
     <div class="accordion" id="faqList">
       <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true">What is the minimum order?</button></h3><div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqList"><div class="accordion-body">Orders start at just 10 pieces. If you're ordering for yourself, message us and we'll sort it out.</div></div></div>
@@ -389,54 +136,9 @@
       <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false">How do I get a quote or place an order?</button></h3><div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqList"><div class="accordion-body">Message us on WhatsApp, call us or find us on Instagram. Tell us what you need, roughly how many pieces and your deadline, and we will send you an estimate based on quantity, design and fabric.</div></div></div>
     </div>
   </div></section>
-</main>
 
-<section class="cta"><div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
-  <h3>Still have a question?</h3>
-  <a class="btn btn-black px-4" data-wa href="#">WhatsApp us</a>
-</div></section>
-
-<footer class="site-footer"><div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
-  <span class="brand">VISTA</span>
-  <div class="d-flex flex-wrap gap-3"><a data-ig href="#">Instagram</a><a data-tel href="#">Call</a><a data-wa href="#">WhatsApp</a></div>
-</div></footer>
-
-<a class="wa-float" data-wa href="#">WhatsApp</a>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script src="main.js"></script>
-</body>
-</html>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Contact | Vista Athleisure</title>
-<meta name="description" content="Contact Vista Athleisure on WhatsApp, by phone or on Instagram. Minimum order 10 pieces.">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-<link href="style.css" rel="stylesheet">
-</head>
-<body>
-<div class="wm" aria-hidden="true">VISTA</div>
-
-<nav class="navbar navbar-expand-lg site-nav"><div class="container">
-  <a class="navbar-brand" href="index.html">VISTA</a>
-  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
-  <div class="collapse navbar-collapse" id="nav"><ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
-    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-    <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
-    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
-    <li class="nav-item"><a class="nav-link" href="how-it-works.html">How It Works</a></li>
-    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-    <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
-    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-    <li class="nav-item ms-lg-3"><a class="btn btn-vista btn-sm px-3" data-wa href="#">Talk to us</a></li>
-  </ul></div>
-</div></nav>
-
-<main class="page">
-  <section class="block"><div class="container">
+  <!-- CONTACT -->
+  <section class="block" id="contact"><div class="container">
     <h2>Let's talk</h2>
     <p class="sub">Message or call us to start your order. Minimum 10 pieces.</p>
     <div class="row g-3">
@@ -445,7 +147,22 @@
       <div class="col-md-4"><a class="contact-card" data-ig href="#"><h3>Instagram</h3><span data-ig-text></span></a></div>
     </div>
   </div></section>
+
 </main>
+
+<!-- Pop-up for a single design -->
+<div class="modal fade" id="designModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg"><div class="modal-content">
+    <div class="modal-header"><h5 class="modal-title" id="modal-title"></h5><button class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+    <div class="modal-body">
+      <div id="modal-img"></div>
+      <div class="d-flex justify-content-between align-items-center mt-3 flex-wrap gap-2">
+        <div><button class="btn btn-ghost" id="prev" aria-label="Previous">&larr;</button> <button class="btn btn-ghost" id="next" aria-label="Next">&rarr;</button></div>
+        <a class="btn btn-vista" id="modal-wa" href="#">Message us about this design</a>
+      </div>
+    </div>
+  </div></div>
+</div>
 
 <section class="cta"><div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
   <h3>Ready to kit out your team?</h3>
