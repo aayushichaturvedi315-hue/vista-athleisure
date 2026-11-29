@@ -56,3 +56,30 @@ document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll("#nav .nav-link").forEach(l => l.addEventListener("click", () => bootstrap.Collapse.getOrCreateInstance(document.getElementById("nav"), { toggle: false }).hide()));
   wireLinks();
 });
+// ===== ADDITION: How It Works timeline fills as you scroll =====
+document.addEventListener("DOMContentLoaded", () => {
+  const tl = document.getElementById("timeline"); if (!tl) return;
+  const fill = document.getElementById("timeline-fill"), steps = [...tl.querySelectorAll(".t-step")];
+  const update = () => {
+    const r = tl.getBoundingClientRect(), mid = window.innerHeight * 0.55;
+    fill.style.height = Math.min(Math.max(mid - r.top, 0), r.height) + "px";
+    steps.forEach(s => s.classList.toggle("active", s.getBoundingClientRect().top < mid));
+  };
+  window.addEventListener("scroll", update, { passive: true });
+  window.addEventListener("resize", update);
+  update();
+});
+ 
+=====================================================================
+OPTIONAL 1 - add a FAQ link to the menu
+In index.html find the Contact menu item:
+  <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+and paste this line just ABOVE it:
+  <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+ 
+OPTIONAL 2 - add a logo-style badge above the main headline
+In index.html find:
+  <div class="hero-text"><h1>
+and change it to:
+  <div class="hero-text"><span class="badge-logo">ORDERS FROM 10 PIECES</span><h1>
+ 
