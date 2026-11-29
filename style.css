@@ -117,7 +117,7 @@ h2::before{content:"";display:inline-block;width:.35em;height:.9em;background:va
 .site-footer .brand{color:var(--gold);font-family:"Arial Black",Impact,sans-serif;font-style:italic}
 .wa-float{position:fixed;right:16px;bottom:16px;z-index:1040;background:var(--gold);color:#140f07;font-weight:800;border-radius:30px;padding:12px 20px;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,.6);animation:pulse 2.4s infinite}
 .wa-float:hover{color:#140f07;transform:scale(1.06)}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(237,180,75,.6)}70%{box-shadow:0 0 0 16px rgba(237,180,75,0)}100%{box-shadow:0 0 0 0 rgba(237,180,75,0)}}
+.wm{color:rgba(237,180,75,.6)!important}
 
 /* Respect people who turn animations off */
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
