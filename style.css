@@ -121,3 +121,5 @@ h2::before{content:"";display:inline-block;width:.35em;height:.9em;background:va
 
 /* Respect people who turn animations off */
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* Make the background VISTA text more visible */
+.wm{color:rgba(237,180,75,.14)!important}
