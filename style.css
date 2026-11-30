@@ -150,3 +150,13 @@ h2::before{content:"";display:inline-block;width:.35em;height:.9em;background:va
 .mock img{object-fit:contain;padding:6px}
 /* Pop-up: keep the full picture on screen */
 #modal-img img{max-width:100%;max-height:70vh;width:auto;margin:0 auto}
+/* Flowing scroll effect */
+@keyframes flowIn{from{opacity:0;transform:translateY(60px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes flowInAlt{from{opacity:0;transform:translateX(40px) translateY(30px) scale(.96)}to{opacity:1;transform:none}}
+.row>[class*="col-"]{animation:flowIn .8s cubic-bezier(.2,.7,.2,1) both;animation-timeline:view();animation-range:entry 0% cover 35%}
+.row>[class*="col-"]:nth-child(even){animation-name:flowInAlt}
+.t-step{animation:flowIn .8s cubic-bezier(.2,.7,.2,1) both;animation-timeline:view();animation-range:entry 0% cover 35%}
+/* Background VISTA word drifts slowly as you scroll */
+@keyframes drift{from{transform:translateY(-6%)}to{transform:translateY(6%)}}
+.wm{animation:drift linear both;animation-timeline:scroll(root)}
+@supports not (animation-timeline:view()){.row>[class*="col-"],.t-step{animation:none}}
