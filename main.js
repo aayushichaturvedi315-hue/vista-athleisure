@@ -1,6 +1,9 @@
-// ---- Edit these three lines when the owner shares the real details ----
-const VISTA = { whatsapp: "919540297055", phone: "+919540297055", phone: "+919711076713" instagram: "https://www.instagram.com/vista_athleisure" };
-// ------------------------------------------------------------------------
+const VISTA = {
+  whatsapp: "919540297055",
+  phone: "+919540297055",
+  phone2: "+919711076713",
+  instagram: "https://www.instagram.com/vista_athleisure"
+};
 
 const waLink = t => "https://wa.me/" + VISTA.whatsapp + "?text=" + encodeURIComponent(t);
 
