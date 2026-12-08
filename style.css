@@ -160,3 +160,10 @@ h2::before{content:"";display:inline-block;width:.35em;height:.9em;background:va
 @keyframes drift{from{transform:translateY(-6%)}to{transform:translateY(6%)}}
 .wm{animation:drift linear both;animation-timeline:scroll(root)}
 @supports not (animation-timeline:view()){.row>[class*="col-"],.t-step{animation:none}}
+@Keyframes slidein { 
+  from { opacity : 0;transform:
+  translateY(30px); }
+to { opacity : 1; transform: translateY(0); }
+}
+.hero-art, .hero-copy {
+  animation: slidein 1s ease-out
