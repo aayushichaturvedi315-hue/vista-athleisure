@@ -4,9 +4,8 @@ const VISTA = { whatsapp: "919540297055", phone: "+919540297055", phone: "+91971
 
 const waLink = t => "https://wa.me/" + VISTA.whatsapp + "?text=" + encodeURIComponent(t);
 
-// Fill in every WhatsApp, call and Instagram link on the page
 function wireLinks(root = document) {
-    root.querySelectorAll("[data-tel2]").forEach(a => a.href = "tel:" + VISTA.phone2.replace(/\s/g, ""));
+  root.querySelectorAll("[data-tel2]").forEach(a => a.href = "tel:" + VISTA.phone2.replace(/\s/g, ""));
   root.querySelectorAll("[data-phone2-text]").forEach(e => e.textContent = VISTA.phone2);
   root.querySelectorAll("[data-wa]").forEach(a => {
     a.href = waLink(a.dataset.wa || "Hi Vista, I'd like to order custom team wear.");
